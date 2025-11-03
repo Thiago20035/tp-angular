@@ -1,0 +1,68 @@
+<h2>Usuarios</h2>
+
+<button (click)="newUser()">Nuevo usuario</button>
+
+<div *ngIf="errorMsg" style="color: red; margin-top:10px;">
+  {{ errorMsg }}
+</div>
+
+<table border="1" cellpadding="6" style="margin-top: 10px; width: 100%;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Apellido</th>
+      <th>Email</th>
+      <th>Genero</th>
+      <th>Ultima Conexion</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let u of users">
+      <td>{{ u.userId }}</td>
+      <td>{{ u.firstName }}</td>
+      <td>{{ u.lastName }}</td>
+      <td>{{ u.email }}</td>
+      <td>{{ u.gender }}</td>
+      <td>{{ u.lastConnectedAddress }}</td>
+      <td>
+        <button (click)="selectUser(u)">Editar</button>
+        <button (click)="deleteUser(u)">Borrar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="selectedUser" style="margin-top:20px; border:1px solid #555; padding:12px;">
+  <h3>
+    {{ selectedUser.userId ? 'Editar usuario' : 'Nuevo usuario' }}
+  </h3>
+
+  <label>Nombre:
+    <input [(ngModel)]="selectedUser.firstName">
+  </label><br>
+
+  <label>Apellido:
+    <input [(ngModel)]="selectedUser.lastName">
+  </label><br>
+
+  <label>Email:
+    <input [(ngModel)]="selectedUser.email">
+  </label><br>
+
+  <label>Genero:
+    <input [(ngModel)]="selectedUser.gender">
+  </label><br>
+
+  <label>Ultima Conexion:
+    <input [(ngModel)]="selectedUser.lastConnectedAddress">
+  </label><br><br>
+
+ <button (click)="save()">Guardar</button>
+
+<div *ngIf="errorMsg" style="color: red; margin-top:10px;">
+  {{ errorMsg }}
+</div>
+</div>

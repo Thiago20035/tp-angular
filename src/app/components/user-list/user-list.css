@@ -1,0 +1,103 @@
+/* Fondo general */
+:host {
+  display: block;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* Título */
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+/* Botones */
+button {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 8px 14px;
+  margin: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #38bdf8, #60a5fa);
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+th {
+  background-color: #334155;
+  color: #93c5fd;
+  text-align: left;
+  padding: 10px;
+  font-size: 15px;
+}
+
+td {
+  border-top: 1px solid #334155;
+  padding: 10px;
+  font-size: 14px;
+}
+
+tr:hover {
+  background-color: #29344c;
+}
+
+/* Formulario */
+div[ngif] {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+input {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: #f8fafc;
+  width: 100%;
+  margin-top: 4px;
+  transition: 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 4px #38bdf8;
+}
+
+/* Mensajes de error */
+div[style*='color: red'] {
+  color: #f87171 !important;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
